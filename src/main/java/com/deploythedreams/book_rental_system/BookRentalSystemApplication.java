@@ -8,6 +8,6 @@ public class BookRentalSystemApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(BookRentalSystemApplication.class, args);
-		System.out.println("HELLO SPRING");
 	}
+
 }
